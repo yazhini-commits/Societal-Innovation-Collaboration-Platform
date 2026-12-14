@@ -1,0 +1,33 @@
+<CodeBlock language="gitignore" editable>
+# Node
+node_modules/
+dist/
+build/
+
+Environment variables
+.env
+.env.*
+!.env.example
+Python
+pycache/
+*.py[cod]
+.venv/
+venv/
+Testing
+coverage/
+.pytest_cache/
+Logs
+.log
+npm-debug.log
+IDE
+.vscode/
+.idea/
+OS
+.DS_Store
+Thumbs.db
+Python model artifacts
+*.pt
+*.pth
+*.keras
+*.h5
+</CodeBlock>
